@@ -1,0 +1,36 @@
+html{
+    background-color: powderblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-id{
+    background-color: brown;
+    color: whitesmoke;
+    padding: 10;
+    font-family: 'Courier New', Courier, monospace, serif ;
+
+}
+
+.site-nav{
+    background-color:peachpuff;
+    padding: 10;
+    font-family: 'Courier New', Courier, monospace, serif ;
+
+}
+
+ul{
+    margin: 20;
+    list-style: georgian;
+}
+
+header {
+    padding: 5px;
+    background-color: aquamarine;
+}
+
+main{
+    background-color: red;
+    color: whitesmoke;
+    padding: 10;
+}
+
